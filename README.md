@@ -20,7 +20,7 @@ This simple Python program converts MKV video files to MP4 format. It provides a
 1. Clone or download this repository to your local machine.
 
    ```bash
-   git clone https://github.com/Mauricio-KND/mkv-mp4_converter.git
+   git clone https://github.com/cheamnorakpanha/mkv-mp4_converter.git
    cd mkv-mp4_converter
 
    ```
@@ -54,11 +54,11 @@ This simple Python program converts MKV video files to MP4 format. It provides a
 1. Run the script:
 
    ```bash
-   python mkv_to_mp4_converter.py
+   python main.py
    ```
 
 - The program will prompt you to select an MKV file for conversion using a file dialog.
-- After selecting the file, the program will perform the conversion to MP4 format.
+- After selecting the file, the program will convert it to MP4 format. The video stream is copied without re-encoding, and the audio is converted to AAC.
 - The converted MP4 file will be saved in the same directory as the input MKV file.
 
 ## Contributing
